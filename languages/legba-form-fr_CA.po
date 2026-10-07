@@ -1,0 +1,3455 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Legba Form 1.0.0\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: legba-form\n"
+
+msgid ""
+"Legba Form is installed twice (free and Pro). Deactivate one of the two "
+"copies."
+msgstr ""
+"Legba Form est installé en double (version gratuite et Pro). Désactivez "
+"l'une des deux copies."
+
+msgid "All forms"
+msgstr "Tous les formulaires"
+
+msgid "New form"
+msgstr "Nouveau formulaire"
+
+msgid "Entries"
+msgstr "Réponses"
+
+msgid "Form builder"
+msgstr "Constructeur de formulaires"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Forms"
+msgstr "Formulaires"
+
+msgid "forms"
+msgstr "formulaires"
+
+msgid "unread entries"
+msgstr "réponses non lues"
+
+msgid "entries (30 days)"
+msgstr "réponses (30 jours)"
+
+msgid "conversion"
+msgstr "conversion"
+
+msgid ""
+"Build forms by drag and drop, collect entries and get notified by email."
+msgstr ""
+"Créez des formulaires par glisser-déposer, recueillez des réponses et soyez "
+"avisé par courriel."
+
+msgid "Import a form"
+msgstr "Importer un formulaire"
+
+msgid "Import"
+msgstr "Importer"
+
+msgid "No forms yet"
+msgstr "Aucun formulaire pour l'instant"
+
+msgid "Start from a template or a blank form. It takes a minute."
+msgstr "Partez d'un modèle ou d'un formulaire vierge. Ça prend une minute."
+
+msgid "Create my first form"
+msgstr "Créer mon premier formulaire"
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Draft"
+msgstr "Brouillon"
+
+msgid "%1$d fields · edited %2$s"
+msgstr "%1$d champs · modifié %2$s"
+
+msgid "entries"
+msgstr "réponses"
+
+msgid "new"
+msgstr "nouvelles"
+
+msgid "views (30 d)"
+msgstr "vues (30 j)"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "More actions"
+msgstr "Plus d'actions"
+
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+msgid "Export (JSON)"
+msgstr "Exporter (JSON)"
+
+msgid "Deactivate"
+msgstr "Désactiver"
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Delete with its entries"
+msgstr "Supprimer avec ses réponses"
+
+msgid "Form deleted."
+msgstr "Formulaire supprimé."
+
+msgid "Form duplicated."
+msgstr "Formulaire dupliqué."
+
+msgid "Form imported."
+msgstr "Formulaire importé."
+
+msgid "This file is not a Legba Form export."
+msgstr "Ce fichier n'est pas une exportation Legba Form."
+
+msgid "Form status changed."
+msgstr "Statut du formulaire modifié."
+
+msgid "Choose a template. You can change everything afterwards."
+msgstr "Choisissez un modèle. Vous pourrez tout modifier ensuite."
+
+msgid "Delete this template"
+msgstr "Supprimer ce modèle"
+
+msgid "Start"
+msgstr "Commencer"
+
+msgid "Use this template"
+msgstr "Utiliser ce modèle"
+
+msgid "You are not allowed to do this."
+msgstr "Vous n'êtes pas autorisé à faire ceci."
+
+msgid "This field is required."
+msgstr "Ce champ est obligatoire."
+
+msgid "Enter a valid email address."
+msgstr "Entrez une adresse courriel valide."
+
+msgid "Enter a valid web address."
+msgstr "Entrez une adresse Web valide."
+
+msgid "Enter a valid phone number."
+msgstr "Entrez un numéro de téléphone valide."
+
+msgid "Enter a valid number."
+msgstr "Entrez un nombre valide."
+
+msgid "The minimum is %s."
+msgstr "Le minimum est %s."
+
+msgid "The maximum is %s."
+msgstr "Le maximum est %s."
+
+msgid "The format is not valid."
+msgstr "Le format n'est pas valide."
+
+msgid "Please correct the highlighted fields."
+msgstr "Veuillez corriger les champs en surbrillance."
+
+msgid "Connection problem. Please try again."
+msgstr "Problème de connexion. Veuillez réessayer."
+
+msgid "Step %1$d of %2$d"
+msgstr "Étape %1$d sur %2$d"
+
+msgid "This file is too large."
+msgstr "Ce fichier est trop volumineux."
+
+msgid "Too many files."
+msgstr "Trop de fichiers."
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Choose a weekday."
+msgstr "Choisissez un jour de semaine."
+
+msgid "Sending…"
+msgstr "Envoi…"
+
+msgid "Choose more options."
+msgstr "Choisissez plus d'options."
+
+msgid "Too many options are selected."
+msgstr "Trop d'options sont sélectionnées."
+
+msgid "This answer is too short."
+msgstr "Cette réponse est trop courte."
+
+msgid "This date is too early."
+msgstr "Cette date est trop tôt."
+
+msgid "This date is too late."
+msgstr "Cette date est trop tard."
+
+msgid "Enter your first and last name."
+msgstr "Entrez votre prénom et votre nom."
+
+msgid "This type of file is not allowed."
+msgstr "Ce type de fichier n'est pas autorisé."
+
+msgid "Copied!"
+msgstr "Copié!"
+
+msgid "Delete permanently? This cannot be undone."
+msgstr "Supprimer définitivement? Cette action est irréversible."
+
+msgid "draft"
+msgstr "brouillon"
+
+msgid "Legba Form"
+msgstr "Legba Form"
+
+msgid "Choose a form"
+msgstr "Choisir un formulaire"
+
+msgid "You have no form yet."
+msgstr "Vous n'avez encore aucun formulaire."
+
+msgid "Create a form"
+msgstr "Créer un formulaire"
+
+msgid "Edit this form"
+msgstr "Modifier ce formulaire"
+
+msgid "Form title"
+msgstr "Titre du formulaire"
+
+msgid "As set in the form"
+msgstr "Comme défini dans le formulaire"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Hide"
+msgstr "Masquer"
+
+msgid "Form"
+msgstr "Formulaire"
+
+msgid "This form no longer exists."
+msgstr "Ce formulaire n'existe plus."
+
+msgid "The form could not be saved."
+msgstr "Le formulaire n'a pas pu être enregistré."
+
+msgid "Calculation"
+msgstr "Calcul"
+
+msgid "Payment / total"
+msgstr "Paiement / total"
+
+msgid "Signature"
+msgstr "Signature"
+
+msgid "Matrix (Likert)"
+msgstr "Matrice (Likert)"
+
+msgid "Image choice"
+msgstr "Choix d'images"
+
+msgid "Label"
+msgstr "Libellé"
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Step title"
+msgstr "Titre de l'étape"
+
+msgid "Shown above the step and in the step list."
+msgstr "Affiché au-dessus de l'étape et dans la liste des étapes."
+
+msgid "Subtitle"
+msgstr "Sous-titre"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "Allowed: links, bold, italic, lists, images."
+msgstr "Autorisés : liens, gras, italique, listes, images."
+
+msgid "Consent text"
+msgstr "Texte de consentement"
+
+msgid "For example: I accept the <a href=\"/privacy\">privacy policy</a>."
+msgstr ""
+"Par exemple : J'accepte la <a href=\"/privacy\">politique de "
+"confidentialité</a>."
+
+msgid "Choices"
+msgstr "Choix"
+
+msgid "Placeholder"
+msgstr "Texte indicatif"
+
+msgid "Help text"
+msgstr "Texte d'aide"
+
+msgid "Required"
+msgstr "Obligatoire"
+
+msgid "Name format"
+msgstr "Format du nom"
+
+msgid "First and last name"
+msgstr "Prénom et nom"
+
+msgid "Full name (one box)"
+msgstr "Nom complet (une seule case)"
+
+msgid "First, middle and last name"
+msgstr "Prénom, deuxième prénom et nom"
+
+msgid "Address format"
+msgstr "Format de l'adresse"
+
+msgid "Full address"
+msgstr "Adresse complète"
+
+msgid "Street, city, postal code"
+msgstr "Rue, ville, code postal"
+
+msgid "Default country"
+msgstr "Pays par défaut"
+
+msgid "Layout of the choices"
+msgstr "Disposition des choix"
+
+msgid "One per line"
+msgstr "Un par ligne"
+
+msgid "Side by side"
+msgstr "Côte à côte"
+
+msgid "2 columns"
+msgstr "2 colonnes"
+
+msgid "3 columns"
+msgstr "3 colonnes"
+
+msgid "Cards"
+msgstr "Cartes"
+
+msgid "\"Other\" choice with a text box"
+msgstr "Choix « Autre » avec une zone de texte"
+
+msgid "Allow several choices"
+msgstr "Permettre plusieurs choix"
+
+msgid "Minimum choices"
+msgstr "Nombre minimal de choix"
+
+msgid "Maximum choices"
+msgstr "Nombre maximal de choix"
+
+msgid "Shuffle the choices"
+msgstr "Mélanger les choix"
+
+msgid "Height (lines)"
+msgstr "Hauteur (lignes)"
+
+msgid "Minimum characters"
+msgstr "Nombre minimal de caractères"
+
+msgid "Maximum characters"
+msgstr "Nombre maximal de caractères"
+
+msgid "Show a character counter"
+msgstr "Afficher un compteur de caractères"
+
+msgid "Needs a maximum."
+msgstr "Nécessite un maximum."
+
+msgid "Input mask"
+msgstr "Masque de saisie"
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "Canadian postal code (A1A 1A1)"
+msgstr "Code postal canadien (A1A 1A1)"
+
+msgid "US ZIP code"
+msgstr "Code ZIP américain"
+
+msgid "Social insurance number (999 999 999)"
+msgstr "Numéro d'assurance sociale (999 999 999)"
+
+msgid "Custom"
+msgstr "Personnalisé"
+
+msgid "Custom mask"
+msgstr "Masque personnalisé"
+
+msgid "9 = digit, A = letter, * = any. Example: AA-9999"
+msgstr ""
+"9 = chiffre, A = lettre, * = n'importe quel caractère. Exemple : AA-9999"
+
+msgid "Validation pattern (regular expression)"
+msgstr "Modèle de validation (expression régulière)"
+
+msgid "Example: [A-Z]{3}[0-9]{4}"
+msgstr "Exemple : [A-Z]{3}[0-9]{4}"
+
+msgid "Phone format"
+msgstr "Format du téléphone"
+
+msgid "North America (514) 555-0123"
+msgstr "Amérique du Nord (514) 555-0123"
+
+msgid "International (+ country code)"
+msgstr "International (+ indicatif de pays)"
+
+msgid "Free"
+msgstr "Libre"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "Step"
+msgstr "Pas"
+
+msgid "Prefix"
+msgstr "Préfixe"
+
+msgid "Example: $"
+msgstr "Exemple : $"
+
+msgid "Suffix"
+msgstr "Suffixe"
+
+msgid "Example: kg"
+msgstr "Exemple : kg"
+
+msgid "Earliest date"
+msgstr "Date au plus tôt"
+
+msgid "A date (2026-12-31), today, +7 days, -1 year…"
+msgstr "Une date (2026-12-31), aujourd'hui, +7 jours, -1 an…"
+
+msgid "Latest date"
+msgstr "Date au plus tard"
+
+msgid "Weekdays only"
+msgstr "Jours de semaine seulement"
+
+msgid "Earliest time"
+msgstr "Heure au plus tôt"
+
+msgid "Latest time"
+msgstr "Heure au plus tard"
+
+msgid "Interval (minutes)"
+msgstr "Intervalle (minutes)"
+
+msgid "Allowed file types"
+msgstr "Types de fichiers autorisés"
+
+msgid "Extensions separated by commas: pdf, jpg, png, docx"
+msgstr "Extensions séparées par des virgules : pdf, jpg, png, docx"
+
+msgid "Maximum size per file (MB)"
+msgstr "Taille maximale par fichier (Mo)"
+
+msgid "Maximum number of files"
+msgstr "Nombre maximal de fichiers"
+
+msgid "Number of stars"
+msgstr "Nombre d'étoiles"
+
+msgid "Label under 0"
+msgstr "Libellé sous 0"
+
+msgid "Example: Not likely"
+msgstr "Exemple : Peu probable"
+
+msgid "Label under 10"
+msgstr "Libellé sous 10"
+
+msgid "Example: Very likely"
+msgstr "Exemple : Très probable"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Medium"
+msgstr "Moyenne"
+
+msgid "Small"
+msgstr "Petite"
+
+msgid "\"Next\" button of the previous step"
+msgstr "Bouton « Suivant » de l'étape précédente"
+
+msgid "\"Back\" button of this step"
+msgstr "Bouton « Retour » de cette étape"
+
+msgid "Default value"
+msgstr "Valeur par défaut"
+
+msgid ""
+"Dynamic values: {get:param} (from the address), {user:email}, "
+"{user:first_name}, {date}, {page_title}"
+msgstr ""
+"Valeurs dynamiques : {get:param} (de l'adresse), {user:email}, "
+"{user:first_name}, {date}, {page_title}"
+
+msgid "Width"
+msgstr "Largeur"
+
+msgid "Hide the label (still read by screen readers)"
+msgstr "Masquer le libellé (toujours lu par les lecteurs d'écran)"
+
+msgid "Short name for entries and exports"
+msgstr "Nom court pour les réponses et les exportations"
+
+msgid "Custom error message"
+msgstr "Message d'erreur personnalisé"
+
+msgid "Field key"
+msgstr "Clé du champ"
+
+msgid ""
+"Used in merge tags {field:key} and integrations. Letters, digits and _ only."
+msgstr ""
+"Utilisée dans les balises de fusion {field:key} et les intégrations. "
+"Lettres, chiffres et _ seulement."
+
+msgid "CSS classes"
+msgstr "Classes CSS"
+
+msgid "First choice"
+msgstr "Premier choix"
+
+msgid "Second choice"
+msgstr "Deuxième choix"
+
+msgid "Third choice"
+msgstr "Troisième choix"
+
+msgid "Consent"
+msgstr "Consentement"
+
+msgid "I agree that my answers are stored to process my request."
+msgstr "J'accepte que mes réponses soient conservées pour traiter ma demande."
+
+msgid "Section title"
+msgstr "Titre de section"
+
+msgid "Write your text here."
+msgstr "Écrivez votre texte ici."
+
+msgid "Next step"
+msgstr "Étape suivante"
+
+msgid "Not at all"
+msgstr "Pas du tout"
+
+msgid "Absolutely"
+msgstr "Absolument"
+
+msgid "— Choose a page —"
+msgstr "— Choisir une page —"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Introduction above the form"
+msgstr "Introduction au-dessus du formulaire"
+
+msgid "Show the form title"
+msgstr "Afficher le titre du formulaire"
+
+msgid "Submit button text"
+msgstr "Texte du bouton d'envoi"
+
+msgid "Scroll to the top of the form when the step changes"
+msgstr "Remonter en haut du formulaire au changement d'étape"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Style"
+msgstr "Style"
+
+msgid ""
+"Colors, font and buttons are set for all forms in Legba Form → Settings."
+msgstr ""
+"Les couleurs, la police et les boutons se règlent pour tous les formulaires "
+"dans Legba Form → Réglages."
+
+msgid "Site default"
+msgstr "Par défaut du site"
+
+msgid "Modern"
+msgstr "Moderne"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Rounded"
+msgstr "Arrondi"
+
+msgid "Classic"
+msgstr "Classique"
+
+msgid "Labels"
+msgstr "Libellés"
+
+msgid "Above the fields"
+msgstr "Au-dessus des champs"
+
+msgid "Floating inside the fields"
+msgstr "Flottants dans les champs"
+
+msgid "Left of the fields"
+msgstr "À gauche des champs"
+
+msgid "Progress of multi-step forms"
+msgstr "Progression des formulaires à plusieurs étapes"
+
+msgid "Progress bar"
+msgstr "Barre de progression"
+
+msgid "Numbered steps"
+msgstr "Étapes numérotées"
+
+msgid "Hidden"
+msgstr "Masqué"
+
+msgid "Maximum width (px, 0 = full width)"
+msgstr "Largeur maximale (px, 0 = pleine largeur)"
+
+msgid "Restrictions"
+msgstr "Restrictions"
+
+msgid "Maximum number of entries (0 = no limit)"
+msgstr "Nombre maximal de réponses (0 = aucune limite)"
+
+msgid "Opens on"
+msgstr "Ouvre le"
+
+msgid "Closes on"
+msgstr "Ferme le"
+
+msgid "Message when the form is closed"
+msgstr "Message lorsque le formulaire est fermé"
+
+msgid "Only for logged-in users"
+msgstr "Seulement pour les utilisateurs connectés"
+
+msgid "Allow attachments in this form"
+msgstr "Permettre les pièces jointes dans ce formulaire"
+
+msgid ""
+"Off: the \"File upload\" fields of this form are hidden and files are "
+"refused."
+msgstr ""
+"Désactivé : les champs « Téléversement de fichier » de ce formulaire sont "
+"masqués et les fichiers sont refusés."
+
+msgid ""
+"Attachments are turned off for the whole site in Legba Form → Settings → "
+"Attachments."
+msgstr ""
+"Les pièces jointes sont désactivées pour tout le site dans Legba Form → "
+"Réglages → Pièces jointes."
+
+msgid "Message for visitors who are not logged in"
+msgstr "Message pour les visiteurs non connectés"
+
+msgid "One entry per"
+msgstr "Une réponse par"
+
+msgid "No limit"
+msgstr "Aucune limite"
+
+msgid "Email address"
+msgstr "Adresse courriel"
+
+msgid "Logged-in user"
+msgstr "Utilisateur connecté"
+
+msgid "Privacy"
+msgstr "Confidentialité"
+
+msgid "Keep entries in WordPress"
+msgstr "Conserver les réponses dans WordPress"
+
+msgid "Off: answers are only sent by email."
+msgstr "Désactivé : les réponses sont seulement envoyées par courriel."
+
+msgid "Delete entries after (days, 0 = site default)"
+msgstr "Supprimer les réponses après (jours, 0 = valeur par défaut du site)"
+
+msgid "Confirmation"
+msgstr "Confirmation"
+
+msgid "After sending"
+msgstr "Après l'envoi"
+
+msgid "Show a message"
+msgstr "Afficher un message"
+
+msgid "Go to a page of the site"
+msgstr "Aller à une page du site"
+
+msgid "Go to an address"
+msgstr "Aller à une adresse"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Hide the form after sending"
+msgstr "Masquer le formulaire après l'envoi"
+
+msgid "Page"
+msgstr "Page"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Merge tags are allowed: https://example.com/thanks?name={field:name}"
+msgstr ""
+"Les balises de fusion sont permises : "
+"https://example.com/thanks?name={field:name}"
+
+msgid "Build"
+msgstr "Construire"
+
+msgid "Emails"
+msgstr "Courriels"
+
+msgid "Share"
+msgstr "Partager"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Saving…"
+msgstr "Enregistrement…"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Unsaved changes"
+msgstr "Modifications non enregistrées"
+
+msgid "Saving failed. Check your connection and try again."
+msgstr "L'enregistrement a échoué. Vérifiez votre connexion et réessayez."
+
+msgid "Undo"
+msgstr "Annuler"
+
+msgid "Redo"
+msgstr "Rétablir"
+
+msgid "Search fields…"
+msgstr "Rechercher des champs…"
+
+msgid "Basic fields"
+msgstr "Champs de base"
+
+msgid "Advanced fields"
+msgstr "Champs avancés"
+
+msgid "Layout"
+msgstr "Mise en page"
+
+msgid "Pro fields"
+msgstr "Champs Pro"
+
+msgid "Available in Legba Form Pro."
+msgstr "Offert dans Legba Form Pro."
+
+msgid "Drag fields here"
+msgstr "Glissez des champs ici"
+
+msgid "Or click a field on the left to add it."
+msgstr "Ou cliquez sur un champ à gauche pour l'ajouter."
+
+msgid "Drop here"
+msgstr "Déposez ici"
+
+msgid "Select a field to edit it."
+msgstr "Sélectionnez un champ pour le modifier."
+
+msgid ""
+"Tips: drag fields to reorder them, Ctrl+D duplicates, Delete removes, Ctrl+Z"
+" undoes, Ctrl+S saves."
+msgstr ""
+"Astuces : glissez les champs pour les réordonner, Ctrl+D duplique, Suppr "
+"supprime, Ctrl+Z annule, Ctrl+S enregistre."
+
+msgid "Advanced"
+msgstr "Avancé"
+
+msgid "Logic"
+msgstr "Logique"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Move up"
+msgstr "Monter"
+
+msgid "Move down"
+msgstr "Descendre"
+
+msgid "Hidden field (not shown to visitors)"
+msgstr "Champ caché (non affiché aux visiteurs)"
+
+msgid "Conditional"
+msgstr "Conditionnel"
+
+msgid "Add a choice"
+msgstr "Ajouter un choix"
+
+msgid "Paste a list"
+msgstr "Coller une liste"
+
+msgid ""
+"One choice per line. Use label|value|price for separate values or prices."
+msgstr ""
+"Un choix par ligne. Utilisez libellé|valeur|prix pour des valeurs ou des "
+"prix distincts."
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Value"
+msgstr "Valeur"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Image address"
+msgstr "Adresse de l'image"
+
+msgid "Separate values"
+msgstr "Valeurs distinctes"
+
+msgid "Prices"
+msgstr "Prix"
+
+msgid "Images"
+msgstr "Images"
+
+msgid "Selected by default"
+msgstr "Sélectionné par défaut"
+
+msgid "Use conditional logic"
+msgstr "Utiliser la logique conditionnelle"
+
+msgid "this field if"
+msgstr "ce champ si"
+
+msgid "this step if"
+msgstr "cette étape si"
+
+msgid "Send this email only if"
+msgstr "Envoyer ce courriel seulement si"
+
+msgid "all"
+msgstr "toutes"
+
+msgid "any"
+msgstr "au moins une"
+
+msgid "of these conditions are met:"
+msgstr "de ces conditions sont remplies :"
+
+msgid "Add a condition"
+msgstr "Ajouter une condition"
+
+msgid "Add other fields first: conditions compare their answers."
+msgstr ""
+"Ajoutez d'abord d'autres champs : les conditions comparent leurs réponses."
+
+msgid "is"
+msgstr "est"
+
+msgid "is not"
+msgstr "n'est pas"
+
+msgid "contains"
+msgstr "contient"
+
+msgid "does not contain"
+msgstr "ne contient pas"
+
+msgid "starts with"
+msgstr "commence par"
+
+msgid "ends with"
+msgstr "se termine par"
+
+msgid "is greater than"
+msgstr "est supérieur à"
+
+msgid "is less than"
+msgstr "est inférieur à"
+
+msgid "is empty"
+msgstr "est vide"
+
+msgid "is filled"
+msgstr "est rempli"
+
+msgid "Full"
+msgstr "Pleine largeur"
+
+msgid "Insert a merge tag"
+msgstr "Insérer une balise de fusion"
+
+msgid "Answers"
+msgstr "Réponses"
+
+msgid "Other"
+msgstr "Autre"
+
+msgid "Email"
+msgstr "Courriel"
+
+msgid "Add an email"
+msgstr "Ajouter un courriel"
+
+msgid ""
+"Send the answers to your team, a confirmation to the person, or both. Merge "
+"tags insert answers."
+msgstr ""
+"Envoyez les réponses à votre équipe, une confirmation à la personne, ou les "
+"deux. Les balises de fusion insèrent les réponses."
+
+msgid "Enabled"
+msgstr "Activé"
+
+msgid "Name (for you)"
+msgstr "Nom (pour vous)"
+
+msgid "Send to"
+msgstr "Envoyer à"
+
+msgid ""
+"Addresses separated by commas. {admin_email} or {field:email} for the person"
+" who answered."
+msgstr ""
+"Adresses séparées par des virgules. {admin_email} ou {field:email} pour la "
+"personne qui a répondu."
+
+msgid "Subject"
+msgstr "Objet"
+
+msgid "Reply to"
+msgstr "Répondre à"
+
+msgid "From name (optional)"
+msgstr "Nom de l'expéditeur (facultatif)"
+
+msgid "Attach uploaded files"
+msgstr "Joindre les fichiers téléversés"
+
+msgid "Confirmation for the person"
+msgstr "Confirmation pour la personne"
+
+msgid "Hello,"
+msgstr "Bonjour,"
+
+msgid "Thank you, we received your answers:"
+msgstr "Merci, nous avons bien reçu vos réponses :"
+
+msgid "We received your answers"
+msgstr "Nous avons reçu vos réponses"
+
+msgid "Shortcode"
+msgstr "Code court"
+
+msgid "Paste it in any page, post or widget."
+msgstr "Collez-le dans n'importe quelle page, article ou widget."
+
+msgid "Block editor"
+msgstr "Éditeur de blocs"
+
+msgid "In the editor, add the \"Legba Form\" block and choose this form."
+msgstr ""
+"Dans l'éditeur, ajoutez le bloc « Legba Form » et choisissez ce formulaire."
+
+msgid "In a theme template"
+msgstr "Dans un modèle de thème"
+
+msgid "Preview link (logged-in team only)"
+msgstr "Lien d'aperçu (équipe connectée seulement)"
+
+msgid "Delete this field? Its answers stay in existing entries."
+msgstr ""
+"Supprimer ce champ? Ses réponses restent dans les réponses existantes."
+
+msgid "You have unsaved changes."
+msgstr "Vous avez des modifications non enregistrées."
+
+msgid "Untitled form"
+msgstr "Formulaire sans titre"
+
+msgid "fields"
+msgstr "champs"
+
+msgid "Drag a file here or click to choose"
+msgstr "Glissez un fichier ici ou cliquez pour choisir"
+
+msgid "— Choose —"
+msgstr "— Choisir —"
+
+msgid "First name"
+msgstr "Prénom"
+
+msgid "Last name"
+msgstr "Nom de famille"
+
+msgid "Middle name"
+msgstr "Deuxième prénom"
+
+msgid "Full name"
+msgstr "Nom complet"
+
+msgid "Street address"
+msgstr "Adresse municipale"
+
+msgid "City"
+msgstr "Ville"
+
+msgid "Postal code"
+msgstr "Code postal"
+
+msgid "Last 30 days"
+msgstr "30 derniers jours"
+
+msgid "views"
+msgstr "vues"
+
+msgid "Open the entries"
+msgstr "Ouvrir les réponses"
+
+msgid "Attachments are turned off in Legba Form → Settings → Attachments."
+msgstr ""
+"Les pièces jointes sont désactivées dans Legba Form → Réglages → Pièces "
+"jointes."
+
+msgid "Form not found"
+msgstr "Formulaire introuvable"
+
+msgid "Loading the builder…"
+msgstr "Chargement du constructeur…"
+
+msgid "The form builder needs JavaScript."
+msgstr "Le constructeur de formulaires nécessite JavaScript."
+
+msgid "Preview: %s"
+msgstr "Aperçu : %s"
+
+msgid "Computer"
+msgstr "Ordinateur"
+
+msgid "Tablet"
+msgstr "Tablette"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Back to the builder"
+msgstr "Retour au constructeur"
+
+msgid "started"
+msgstr "commencés"
+
+msgid "sent"
+msgstr "envoyés"
+
+msgid "Entries of this form"
+msgstr "Réponses de ce formulaire"
+
+msgid "Every answer received by your forms."
+msgstr "Toutes les réponses reçues par vos formulaires."
+
+msgid "From"
+msgstr "Du"
+
+msgid "to"
+msgstr "au"
+
+msgid "Search answers…"
+msgstr "Rechercher dans les réponses…"
+
+msgid "Filter"
+msgstr "Filtrer"
+
+msgid "Export CSV"
+msgstr "Exporter en CSV"
+
+msgid "All"
+msgstr "Toutes"
+
+msgid "Unread"
+msgstr "Non lues"
+
+msgid "Starred"
+msgstr "Avec étoile"
+
+msgid "Partial"
+msgstr "Partielles"
+
+msgid "Awaiting payment"
+msgstr "En attente de paiement"
+
+msgid "Spam"
+msgstr "Indésirables"
+
+msgid "Trash"
+msgstr "Corbeille"
+
+msgid "No entries here"
+msgstr "Aucune réponse ici"
+
+msgid "Answers will appear here as soon as someone fills your form."
+msgstr ""
+"Les réponses apparaîtront ici dès que quelqu'un remplira votre formulaire."
+
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+msgid "Star"
+msgstr "Étoile"
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Remove star"
+msgstr "Retirer l'étoile"
+
+msgid "Add star"
+msgstr "Marquer d'une étoile"
+
+msgid "%s ago"
+msgstr "il y a %s"
+
+msgid "Mark as read"
+msgstr "Marquer comme lue"
+
+msgid "Mark as unread"
+msgstr "Marquer comme non lue"
+
+msgid "Mark as spam"
+msgstr "Marquer comme indésirable"
+
+msgid "Move to trash"
+msgstr "Mettre à la corbeille"
+
+msgid "Not spam"
+msgstr "Pas indésirable"
+
+msgid "Restore"
+msgstr "Restaurer"
+
+msgid "Delete permanently"
+msgstr "Supprimer définitivement"
+
+msgid "Bulk actions"
+msgstr "Actions groupées"
+
+msgid "(no summary)"
+msgstr "(aucun résumé)"
+
+msgid "Entry not found"
+msgstr "Réponse introuvable"
+
+msgid "Back to entries"
+msgstr "Retour aux réponses"
+
+msgid "Entry #%d"
+msgstr "Réponse n° %d"
+
+msgid "Team notes"
+msgstr "Notes de l'équipe"
+
+msgid "Note"
+msgstr "Note"
+
+msgid "Add a private note for the team…"
+msgstr "Ajouter une note privée pour l'équipe…"
+
+msgid "Add note"
+msgstr "Ajouter la note"
+
+msgid "Read"
+msgstr "Lue"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Received"
+msgstr "Reçue"
+
+msgid "Updated"
+msgstr "Mise à jour"
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid "Payment"
+msgstr "Paiement"
+
+msgid "Time to fill"
+msgstr "Temps de remplissage"
+
+msgid "IP address"
+msgstr "Adresse IP"
+
+msgid "Browser"
+msgstr "Navigateur"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Print"
+msgstr "Imprimer"
+
+msgid "Reply by email"
+msgstr "Répondre par courriel"
+
+msgid "Newer"
+msgstr "Plus récente"
+
+msgid "Older"
+msgstr "Plus ancienne"
+
+msgid "Note added."
+msgstr "Note ajoutée."
+
+msgid "Entry"
+msgstr "Réponse"
+
+msgid "Export Excel"
+msgstr "Exporter Excel"
+
+msgid "Single line text"
+msgstr "Texte sur une ligne"
+
+msgid "Paragraph text"
+msgstr "Texte en paragraphe"
+
+msgid "Number"
+msgstr "Nombre"
+
+msgid "Dropdown"
+msgstr "Liste déroulante"
+
+msgid "Multiple choice"
+msgstr "Choix multiple"
+
+msgid "Checkboxes"
+msgstr "Cases à cocher"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Time"
+msgstr "Heure"
+
+msgid "Website"
+msgstr "Site Web"
+
+msgid "File upload"
+msgstr "Téléversement de fichier"
+
+msgid "Star rating"
+msgstr "Évaluation par étoiles"
+
+msgid "Opinion scale (0-10)"
+msgstr "Échelle d’opinion (0-10)"
+
+msgid "Slider"
+msgstr "Curseur"
+
+msgid "Hidden field"
+msgstr "Champ caché"
+
+msgid "Text / HTML"
+msgstr "Texte / HTML"
+
+msgid "Divider"
+msgstr "Séparateur"
+
+msgid "Page break (new step)"
+msgstr "Saut de page (nouvelle étape)"
+
+msgid "Choose a rating."
+msgstr "Choisissez une note."
+
+msgid "Choose a value."
+msgstr "Choisissez une valeur."
+
+msgid "Accepted"
+msgstr "Accepté"
+
+msgid "Send"
+msgstr "Envoyer"
+
+msgid "Thank you! Your answers have been received."
+msgstr "Merci! Vos réponses ont bien été reçues."
+
+msgid "Admin notification"
+msgstr "Notification à l’administrateur"
+
+msgid "New entry: {form_title}"
+msgstr "Nouvelle réponse : {form_title}"
+
+msgid "This form is closed."
+msgstr "Ce formulaire est fermé."
+
+msgid "Please log in to fill this form."
+msgstr "Veuillez vous connecter pour remplir ce formulaire."
+
+msgid "%s (copy)"
+msgstr "%s (copie)"
+
+msgid "All answers"
+msgstr "Toutes les réponses"
+
+msgid "Entry number"
+msgstr "Numéro de la réponse"
+
+msgid "Site name"
+msgstr "Nom du site"
+
+msgid "Site admin email"
+msgstr "Courriel de l’administrateur du site"
+
+msgid "Page of the form"
+msgstr "Page du formulaire"
+
+msgid "Link to the entry (admin)"
+msgstr "Lien vers la réponse (admin)"
+
+msgid "Logged-in user email"
+msgstr "Courriel de l’utilisateur connecté"
+
+msgid "Logged-in user name"
+msgstr "Nom de l’utilisateur connecté"
+
+msgid "Legba Form entries"
+msgstr "Réponses Legba Form"
+
+msgid "Form entries"
+msgstr "Réponses aux formulaires"
+
+msgid ""
+"When you fill a form on this site, we keep your answers so that we can reply"
+" and follow up on your request. Files you send are stored privately and only"
+" our team can open them. We do not keep your IP address unless stated "
+"otherwise. We also note how you reached the form (the campaign in the page "
+"address, such as utm_source, and the site you came from), without any "
+"cookie. You can ask us for a copy of your answers or for their deletion."
+msgstr ""
+"Lorsque vous remplissez un formulaire sur ce site, nous conservons vos "
+"réponses afin de pouvoir vous répondre et donner suite à votre demande. Les "
+"fichiers que vous envoyez sont stockés de façon privée et seule notre équipe"
+" peut les ouvrir. Nous ne conservons pas votre adresse IP, sauf indication "
+"contraire. Nous notons aussi comment vous êtes arrivé au formulaire (la "
+"campagne indiquée dans l'adresse de la page, comme utm_source, et le site "
+"d'où vous venez), sans aucun témoin (cookie). Vous pouvez nous demander une "
+"copie de vos réponses ou leur suppression."
+
+msgid "Legba Form: this form does not exist or is not published."
+msgstr "Legba Form : ce formulaire n’existe pas ou n’est pas publié."
+
+msgid "Log in"
+msgstr "Se connecter"
+
+msgid "You have already filled this form. Thank you!"
+msgstr "Vous avez déjà rempli ce formulaire. Merci!"
+
+msgid "Leave this field empty"
+msgstr "Laissez ce champ vide"
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Step %d"
+msgstr "Étape %d"
+
+msgid "Please specify"
+msgstr "Veuillez préciser"
+
+msgid "Apartment, suite (optional)"
+msgstr "Appartement, bureau (facultatif)"
+
+msgid "Province / State"
+msgstr "Province / État"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "%1$s · up to %2$d MB"
+msgstr "%1$s · jusqu’à %2$d Mo"
+
+msgid "Drag your file here or click to choose"
+msgstr "Glissez votre fichier ici ou cliquez pour choisir"
+
+msgid "Look of the forms"
+msgstr "Apparence des formulaires"
+
+msgid "Fields and buttons"
+msgstr "Champs et boutons"
+
+msgid "Sender"
+msgstr "Expéditeur"
+
+msgid "Built-in protection"
+msgstr "Protection intégrée"
+
+msgid "Personal data"
+msgstr "Données personnelles"
+
+msgid "Access"
+msgstr "Accès"
+
+msgid "Modern (soft cards)"
+msgstr "Moderne (cartes douces)"
+
+msgid "Minimal (lines)"
+msgstr "Minimal (lignes)"
+
+msgid "Rounded (friendly)"
+msgstr "Arrondi (convivial)"
+
+msgid "Classic (boxed fields)"
+msgstr "Classique (champs encadrés)"
+
+msgid "Main color"
+msgstr "Couleur principale"
+
+msgid "Accent color (progress bar, highlights)"
+msgstr "Couleur d’accent (barre de progression, éléments en surbrillance)"
+
+msgid "Color scheme"
+msgstr "Palette de couleurs"
+
+msgid "Follow the theme"
+msgstr "Suivre le thème"
+
+msgid "Always light"
+msgstr "Toujours clair"
+
+msgid "Always dark"
+msgstr "Toujours sombre"
+
+msgid "Font"
+msgstr "Police"
+
+msgid "Same as the theme"
+msgstr "Identique au thème"
+
+msgid "System (clean, fast)"
+msgstr "Système (épurée, rapide)"
+
+msgid "Humanist (friendly)"
+msgstr "Humaniste (conviviale)"
+
+msgid "Serif (classic)"
+msgstr "Serif (classique)"
+
+msgid "Corner rounding"
+msgstr "Arrondi des coins"
+
+msgid "Field size"
+msgstr "Taille des champs"
+
+msgid "Button style"
+msgstr "Style des boutons"
+
+msgid "Gradient"
+msgstr "Dégradé"
+
+msgid "Solid"
+msgstr "Plein"
+
+msgid "Outline"
+msgstr "Contour"
+
+msgid "Pill"
+msgstr "Pilule"
+
+msgid "Full-width submit button"
+msgstr "Bouton d’envoi pleine largeur"
+
+msgid "Animations"
+msgstr "Animations"
+
+msgid ""
+"Smooth transitions between steps and when fields appear. Turned off for "
+"visitors who ask their device for less motion."
+msgstr ""
+"Transitions fluides entre les étapes et à l’apparition des champs. "
+"Désactivées pour les visiteurs dont l’appareil demande moins de mouvement."
+
+msgid "From name"
+msgstr "Nom de l’expéditeur"
+
+msgid "From address"
+msgstr "Adresse de l’expéditeur"
+
+msgid ""
+"Use an address of your own domain so emails are not marked as spam. Leave "
+"empty for the WordPress default."
+msgstr ""
+"Utilisez une adresse de votre propre domaine pour que les courriels ne "
+"soient pas marqués comme indésirables. Laissez vide pour utiliser la valeur "
+"par défaut de WordPress."
+
+msgid "Designed HTML emails"
+msgstr "Courriels HTML mis en forme"
+
+msgid "Off: plain text emails."
+msgstr "Désactivé : courriels en texte brut."
+
+msgid "Logo in emails (image address)"
+msgstr "Logo dans les courriels (adresse de l’image)"
+
+msgid "Footer text"
+msgstr "Texte du pied de page"
+
+msgid "Invisible trap for robots (honeypot)"
+msgstr "Piège invisible pour les robots (honeypot)"
+
+msgid "Minimum time to fill a form"
+msgstr "Temps minimum pour remplir un formulaire"
+
+msgid "seconds"
+msgstr "secondes"
+
+msgid "Robots submit instantly; people never do. 0 = off."
+msgstr ""
+"Les robots soumettent instantanément; les humains, jamais. 0 = désactivé."
+
+msgid "Submissions per visitor per hour"
+msgstr "Soumissions par visiteur par heure"
+
+msgid "0 = no limit. Visitors are told kindly to try again later."
+msgstr ""
+"0 = aucune limite. Les visiteurs sont invités poliment à réessayer plus "
+"tard."
+
+msgid "Check with Akismet when it is active"
+msgstr "Vérifier avec Akismet lorsqu’il est actif"
+
+msgid "Blocked words and email domains"
+msgstr "Mots et domaines de courriel bloqués"
+
+msgid ""
+"One per line. A submission that contains one of them is marked as spam."
+msgstr ""
+"Un par ligne. Une soumission qui en contient un est marquée comme "
+"indésirable."
+
+msgid "Keep the IP address of each entry"
+msgstr "Conserver l’adresse IP de chaque réponse"
+
+msgid "Off by default. Spam checks work without storing it."
+msgstr ""
+"Désactivé par défaut. Les vérifications anti-indésirables fonctionnent sans "
+"la stocker."
+
+msgid "Delete entries automatically after"
+msgstr "Supprimer automatiquement les réponses après"
+
+msgid "days"
+msgstr "jours"
+
+msgid "0 = keep them. Each form can set its own delay."
+msgstr "0 = les conserver. Chaque formulaire peut définir son propre délai."
+
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+msgid "Let visitors attach files to forms"
+msgstr "Permettre aux visiteurs de joindre des fichiers aux formulaires"
+
+msgid ""
+"Off: every \"File upload\" field is hidden on the site and no file is "
+"accepted, even by forms that have one. Files already received stay available"
+" in the entries."
+msgstr ""
+"Désactivé : tous les champs « Téléversement de fichier » sont masqués sur le"
+" site et aucun fichier n’est accepté, même par les formulaires qui en "
+"contiennent. Les fichiers déjà reçus restent disponibles dans les réponses."
+
+msgid "Only logged-in users can attach files"
+msgstr "Seuls les utilisateurs connectés peuvent joindre des fichiers"
+
+msgid "Limits for every form"
+msgstr "Limites pour tous les formulaires"
+
+msgid "Maximum size per file"
+msgstr "Taille maximale par fichier"
+
+msgid ""
+"A form field can ask for less, never for more. Your hosting may also have "
+"its own limit."
+msgstr ""
+"Un champ peut demander moins, jamais plus. Votre hébergeur peut aussi avoir "
+"sa propre limite."
+
+msgid ""
+"Extensions separated by commas. A field can only accept types from this "
+"list. Scripts and web pages are always refused."
+msgstr ""
+"Extensions séparées par des virgules. Un champ ne peut accepter que les "
+"types de cette liste. Les scripts et les pages web sont toujours refusés."
+
+msgid "Delete forms and entries when the plugin is deleted"
+msgstr ""
+"Supprimer les formulaires et les réponses lorsque l’extension est supprimée"
+
+msgid "Who manages forms and entries"
+msgstr "Qui gère les formulaires et les réponses"
+
+msgid "Administrators"
+msgstr "Administrateurs"
+
+msgid "Editors and administrators"
+msgstr "Éditeurs et administrateurs"
+
+msgid "Spam protection"
+msgstr "Protection contre les indésirables"
+
+msgid "Privacy and access"
+msgstr "Confidentialité et accès"
+
+msgid ""
+"Defaults for every form. Each form can change its own design, emails and "
+"limits in the builder."
+msgstr ""
+"Valeurs par défaut pour tous les formulaires. Chaque formulaire peut "
+"modifier son propre design, ses courriels et ses limites dans le "
+"constructeur."
+
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Saved. Leave empty to keep it, type - to remove it."
+msgstr ""
+"Enregistré. Laissez vide pour le conserver, tapez - pour le supprimer."
+
+msgid "Not set."
+msgstr "Non défini."
+
+msgid ""
+"This page has been open for too long. Reload it and send the form again."
+msgstr ""
+"Cette page est ouverte depuis trop longtemps. Rechargez-la et envoyez le "
+"formulaire de nouveau."
+
+msgid "Back to the form"
+msgstr "Retour au formulaire"
+
+msgid "This form is not available."
+msgstr "Ce formulaire n’est pas disponible."
+
+msgid "The page expired. Please reload it and try again."
+msgstr "La page a expiré. Veuillez la recharger et réessayer."
+
+msgid "Too many submissions. Please try again later."
+msgstr "Trop de soumissions. Veuillez réessayer plus tard."
+
+msgid "This email address has already filled this form."
+msgstr "Cette adresse courriel a déjà rempli ce formulaire."
+
+msgid "Confirmation to the person"
+msgstr "Confirmation à la personne"
+
+msgid "Blank form"
+msgstr "Formulaire vierge"
+
+msgid "Start from scratch."
+msgstr "Partir de zéro."
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Name, email, subject and message."
+msgstr "Nom, courriel, objet et message."
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Partnership"
+msgstr "Partenariat"
+
+msgid "Volunteering"
+msgstr "Bénévolat"
+
+msgid "I agree that my information is used to answer my request."
+msgstr ""
+"J’accepte que mes informations soient utilisées pour répondre à ma demande."
+
+msgid "Thank you {field:name}! We will get back to you soon."
+msgstr "Merci {field:name}! Nous vous répondrons bientôt."
+
+msgid "Event registration"
+msgstr "Inscription à un événement"
+
+msgid "Contact details, number of people, dietary needs."
+msgstr "Coordonnées, nombre de personnes, besoins alimentaires."
+
+msgid "Number of people"
+msgstr "Nombre de personnes"
+
+msgid "Will you join us for the meal?"
+msgstr "Serez-vous des nôtres pour le repas?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Dietary needs"
+msgstr "Besoins alimentaires"
+
+msgid "Vegetarian"
+msgstr "Végétarien"
+
+msgid "Vegan"
+msgstr "Végétalien"
+
+msgid "Halal"
+msgstr "Halal"
+
+msgid "Gluten-free"
+msgstr "Sans gluten"
+
+msgid "Accessibility needs or questions"
+msgstr "Besoins d’accessibilité ou questions"
+
+msgid "See you soon, {field:name}! A confirmation was sent to {field:email}."
+msgstr ""
+"À bientôt, {field:name}! Une confirmation a été envoyée à {field:email}."
+
+msgid "Your registration: {form_title}"
+msgstr "Votre inscription : {form_title}"
+
+msgid ""
+"Hello,\n"
+"\n"
+"Thank you for registering. Here is a summary of your answers:\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Merci de votre inscription. Voici un résumé de vos réponses :\n"
+"\n"
+"{all_fields}"
+
+msgid "Volunteer application"
+msgstr "Candidature de bénévole"
+
+msgid "Availability, interests and skills over two steps."
+msgstr "Disponibilités, intérêts et compétences en deux étapes."
+
+msgid "About you"
+msgstr "À propos de vous"
+
+msgid "Your involvement"
+msgstr "Votre engagement"
+
+msgid "I would like to help with"
+msgstr "J’aimerais aider pour"
+
+msgid "Events"
+msgstr "Événements"
+
+msgid "Youth mentoring"
+msgstr "Mentorat jeunesse"
+
+msgid "Translation"
+msgstr "Traduction"
+
+msgid "Communications"
+msgstr "Communications"
+
+msgid "Office work"
+msgstr "Travail de bureau"
+
+msgid "Driving"
+msgstr "Conduite"
+
+msgid "Availability"
+msgstr "Disponibilités"
+
+msgid "Weekdays"
+msgstr "En semaine"
+
+msgid "Evenings"
+msgstr "Soirs"
+
+msgid "Weekends"
+msgstr "Fins de semaine"
+
+msgid "Tell us about your experience"
+msgstr "Parlez-nous de votre expérience"
+
+msgid "Background check"
+msgstr "Vérification des antécédents"
+
+msgid "I accept that a background check may be required for some roles."
+msgstr ""
+"J’accepte qu’une vérification des antécédents puisse être exigée pour "
+"certains rôles."
+
+msgid ""
+"Thank you for offering your time! Our volunteer coordinator will contact "
+"you."
+msgstr ""
+"Merci d’offrir votre temps! Notre coordonnateur des bénévoles communiquera "
+"avec vous."
+
+msgid "Membership"
+msgstr "Adhésion"
+
+msgid "Membership request with category and consent."
+msgstr "Demande d’adhésion avec catégorie et consentement."
+
+msgid "Membership type"
+msgstr "Type d’adhésion"
+
+msgid "Individual"
+msgstr "Individuelle"
+
+msgid "Family"
+msgstr "Familiale"
+
+msgid "Student"
+msgstr "Étudiante"
+
+msgid "Organization"
+msgstr "Organisme"
+
+msgid "Organization name"
+msgstr "Nom de l’organisme"
+
+msgid "I agree to the mission and code of conduct of the organization."
+msgstr "J’adhère à la mission et au code de conduite de l’organisme."
+
+msgid "Welcome! Your membership request was received."
+msgstr "Bienvenue! Votre demande d’adhésion a bien été reçue."
+
+msgid "Satisfaction survey"
+msgstr "Sondage de satisfaction"
+
+msgid "Stars, 0–10 recommendation score and comments."
+msgstr "Étoiles, note de recommandation de 0 à 10 et commentaires."
+
+msgid "Overall, how satisfied are you?"
+msgstr "Dans l’ensemble, quel est votre niveau de satisfaction?"
+
+msgid "How likely are you to recommend us to a friend?"
+msgstr "Quelle est la probabilité que vous nous recommandiez à un ami?"
+
+msgid "Not likely"
+msgstr "Peu probable"
+
+msgid "Very likely"
+msgstr "Très probable"
+
+msgid "What did you appreciate?"
+msgstr "Qu’avez-vous apprécié?"
+
+msgid "Welcome"
+msgstr "Accueil"
+
+msgid "Location"
+msgstr "Lieu"
+
+msgid "What could we improve?"
+msgstr "Que pourrions-nous améliorer?"
+
+msgid "Email (optional, if you want an answer)"
+msgstr "Courriel (facultatif, si vous souhaitez une réponse)"
+
+msgid "Thank you for your feedback!"
+msgstr "Merci de vos commentaires!"
+
+msgid "Incident report"
+msgstr "Signalement d’incident"
+
+msgid ""
+"Confidential report (discrimination, profiling…) with date, place, witnesses"
+" and files."
+msgstr ""
+"Signalement confidentiel (discrimination, profilage…) avec date, lieu, "
+"témoins et fichiers."
+
+msgid "What happened"
+msgstr "Ce qui s’est passé"
+
+msgid "Date of the incident"
+msgstr "Date de l’incident"
+
+msgid "Approximate time"
+msgstr "Heure approximative"
+
+msgid "Place (city, street, building)"
+msgstr "Lieu (ville, rue, bâtiment)"
+
+msgid "Type of incident"
+msgstr "Type d’incident"
+
+msgid "Racial profiling"
+msgstr "Profilage racial"
+
+msgid "Discrimination"
+msgstr "Discrimination"
+
+msgid "Harassment"
+msgstr "Harcèlement"
+
+msgid "Refusal of service"
+msgstr "Refus de service"
+
+msgid "Describe what happened"
+msgstr "Décrivez ce qui s’est passé"
+
+msgid "Were there witnesses?"
+msgstr "Y avait-il des témoins?"
+
+msgid "Photos, videos or documents (optional)"
+msgstr "Photos, vidéos ou documents (facultatif)"
+
+msgid "How to reach you"
+msgstr "Comment vous joindre"
+
+msgid "Do you want us to contact you?"
+msgstr "Souhaitez-vous que nous communiquions avec vous?"
+
+msgid "No, anonymous report"
+msgstr "Non, signalement anonyme"
+
+msgid "Confidentiality"
+msgstr "Confidentialité"
+
+msgid ""
+"I understand that my report is confidential and will only be shared with my "
+"permission."
+msgstr ""
+"Je comprends que mon signalement est confidentiel et ne sera partagé qu’avec"
+" ma permission."
+
+msgid "Thank you for your trust. Your report was received confidentially."
+msgstr ""
+"Merci de votre confiance. Votre signalement a été reçu de façon "
+"confidentielle."
+
+msgid "Job application"
+msgstr "Candidature à un emploi"
+
+msgid "Position, CV upload, cover letter and availability."
+msgstr "Poste, téléversement du CV, lettre de présentation et disponibilités."
+
+msgid "Position"
+msgstr "Poste"
+
+msgid "Community worker"
+msgstr "Intervenant·e communautaire"
+
+msgid "Project coordinator"
+msgstr "Coordonnateur·trice de projet"
+
+msgid "Internship"
+msgstr "Stage"
+
+msgid "CV"
+msgstr "CV"
+
+msgid "Why do you want to join us?"
+msgstr "Pourquoi voulez-vous vous joindre à nous ?"
+
+msgid "Available from"
+msgstr "Disponible à partir du"
+
+msgid "LinkedIn or portfolio"
+msgstr "LinkedIn ou portfolio"
+
+msgid "Thank you for your application, {field:name}!"
+msgstr "Merci pour votre candidature, {field:name} !"
+
+msgid "Appointment request"
+msgstr "Demande de rendez-vous"
+
+msgid "Preferred date, time and reason."
+msgstr "Date, heure et motif souhaités."
+
+msgid "Preferred date"
+msgstr "Date souhaitée"
+
+msgid "Preferred time"
+msgstr "Heure souhaitée"
+
+msgid "Morning"
+msgstr "Matin"
+
+msgid "Afternoon"
+msgstr "Après-midi"
+
+msgid "Evening"
+msgstr "Soir"
+
+msgid "Meeting"
+msgstr "Rencontre"
+
+msgid "In person"
+msgstr "En personne"
+
+msgid "By phone"
+msgstr "Par téléphone"
+
+msgid "Video call"
+msgstr "Appel vidéo"
+
+msgid "Reason"
+msgstr "Motif"
+
+msgid "Your request was received. We will confirm the appointment by email."
+msgstr ""
+"Votre demande a bien été reçue. Nous confirmerons le rendez-vous par "
+"courriel."
+
+msgid "Newsletter signup"
+msgstr "Inscription à l'infolettre"
+
+msgid "Short form: first name, email and interests."
+msgstr "Formulaire court : prénom, courriel et intérêts."
+
+msgid "Topics"
+msgstr "Sujets"
+
+msgid "News"
+msgstr "Nouvelles"
+
+msgid "I agree to receive emails. I can unsubscribe at any time."
+msgstr ""
+"J'accepte de recevoir des courriels. Je peux me désabonner en tout temps."
+
+msgid "You are subscribed. Thank you!"
+msgstr "Vous êtes abonné·e. Merci !"
+
+msgid "Subscribe"
+msgstr "S'abonner"
+
+msgid "Suggestion box"
+msgstr "Boîte à suggestions"
+
+msgid "Anonymous ideas and suggestions."
+msgstr "Idées et suggestions anonymes."
+
+msgid "Topic"
+msgstr "Sujet"
+
+msgid "Programs"
+msgstr "Programmes"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Your idea"
+msgstr "Votre idée"
+
+msgid "This form is anonymous: we do not ask for your name."
+msgstr "Ce formulaire est anonyme : nous ne demandons pas votre nom."
+
+msgid "Thank you for your idea!"
+msgstr "Merci pour votre idée !"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Campaign"
+msgstr "Campagne"
+
+msgid "Keyword"
+msgstr "Mot-clé"
+
+msgid "Coming from"
+msgstr "Provenance"
+
+msgid "Where the person came from"
+msgstr "D'où vient la personne"
+
+msgid "The file could not be uploaded. Please try again."
+msgstr "Le fichier n'a pas pu être téléversé. Veuillez réessayer."
+
+msgid "Each file must be %d MB or less."
+msgstr "Chaque fichier doit faire %d Mo ou moins."
+
+msgid "This type of file is not accepted."
+msgstr "Ce type de fichier n'est pas accepté."
+
+msgid "File not found."
+msgstr "Fichier introuvable."
+
+msgid "Webhook %1$s → %2$s: %3$s"
+msgstr "Webhook %1$s → %2$s : %3$s"
+
+msgid "Post created: %s"
+msgstr "Publication créée : %s"
+
+msgid "Appointment booking"
+msgstr "Prise de rendez-vous"
+
+msgid "Open days"
+msgstr "Jours ouverts"
+
+msgid ""
+"Numbers separated by commas: 1 = Monday … 7 = Sunday. Example: 1,2,3,4,5"
+msgstr ""
+"Chiffres séparés par des virgules : 1 = lundi … 7 = dimanche. Exemple : "
+"1,2,3,4,5"
+
+msgid "First slot"
+msgstr "Premier créneau"
+
+msgid "Closing time"
+msgstr "Heure de fermeture"
+
+msgid "Length of a slot (minutes)"
+msgstr "Durée d'un créneau (minutes)"
+
+msgid "People per slot"
+msgstr "Personnes par créneau"
+
+msgid "Book at least … hours ahead"
+msgstr "Réserver au moins … heures à l'avance"
+
+msgid "Book up to … days ahead"
+msgstr "Réserver jusqu'à … jours à l'avance"
+
+msgid "Closed days"
+msgstr "Jours fermés"
+
+msgid "One date per line (2026-12-25)."
+msgstr "Une date par ligne (2026-12-25)."
+
+msgid "Place (shown in the calendar file)"
+msgstr "Lieu (affiché dans le fichier calendrier)"
+
+msgid "Choose a time"
+msgstr "Choisissez une heure"
+
+msgid "This time is no longer available. Please choose another one."
+msgstr "Cette heure n'est plus disponible. Veuillez en choisir une autre."
+
+msgid "Day"
+msgstr "Jour"
+
+msgid "Choose a day to see the free times."
+msgstr "Choisissez un jour pour voir les heures libres."
+
+msgid "Typed in the list"
+msgstr "Saisis dans la liste"
+
+msgid "Published: %s"
+msgstr "Publié : %s"
+
+msgid "Terms: %s"
+msgstr "Termes : %s"
+
+msgid "Users of the site"
+msgstr "Utilisateurs du site"
+
+msgid "Upcoming Legba Event events"
+msgstr "Événements à venir de Legba Event"
+
+msgid "Fill the choices from"
+msgstr "Remplir les choix à partir de"
+
+msgid "The list updates by itself when you add content to the site."
+msgstr ""
+"La liste se met à jour d'elle-même lorsque vous ajoutez du contenu au site."
+
+msgid "Each answer can be sent only once"
+msgstr "Chaque réponse ne peut être envoyée qu'une seule fois"
+
+msgid "For example a member number or an email address."
+msgstr "Par exemple, un numéro de membre ou une adresse courriel."
+
+msgid "Places"
+msgstr "Places"
+
+msgid "full"
+msgstr "complet"
+
+msgid "\"%s\" is full. Please choose another option."
+msgstr "« %s » est complet. Veuillez choisir une autre option."
+
+msgid "This answer was already sent."
+msgstr "Cette réponse a déjà été envoyée."
+
+msgid "Your link to finish: %s"
+msgstr "Votre lien pour terminer : %s"
+
+msgid ""
+"Hello,\n"
+"\n"
+"Your answers to \"%1\\$s\" are saved. Use this link to finish the form:\n"
+"\n"
+"%2\\$s\n"
+"\n"
+"The link works for %3\\$d days. Keep it private: anyone with it can see your answers."
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Vos réponses à « %1\\$s » sont enregistrées. Utilisez ce lien pour terminer le formulaire :\n"
+"\n"
+"%2\\$s\n"
+"\n"
+"Le lien est valide pendant %3\\$d jours. Gardez-le privé : toute personne qui l'a peut voir vos réponses."
+
+msgid "Pro tools"
+msgstr "Outils Pro"
+
+msgid "Download as PDF"
+msgstr "Télécharger en PDF"
+
+msgid "Edit the answers"
+msgstr "Modifier les réponses"
+
+msgid "Save the answers"
+msgstr "Enregistrer les réponses"
+
+msgid "Entry not found."
+msgstr "Réponse introuvable."
+
+msgid "Answers edited: %s"
+msgstr "Réponses modifiées : %s"
+
+msgid "Entry #%1$d · %2$s"
+msgstr "Réponse nº %1$d · %2$s"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "paid"
+msgstr "payé"
+
+msgid "Access code"
+msgstr "Code d'accès"
+
+msgid ""
+"Visitors must type this code to see the form (members, participants of a "
+"training…). Empty = open to all."
+msgstr ""
+"Les visiteurs doivent saisir ce code pour voir le formulaire (membres, "
+"participants d'une formation…). Vide = ouvert à tous."
+
+msgid "This form is protected. Enter the access code:"
+msgstr "Ce formulaire est protégé. Saisissez le code d'accès :"
+
+msgid "This code is not right."
+msgstr "Ce code n'est pas bon."
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Too many attempts. Please try again later."
+msgstr "Trop de tentatives. Veuillez réessayer plus tard."
+
+msgid "This form needs an access code. Reload the page."
+msgstr "Ce formulaire demande un code d'accès. Rechargez la page."
+
+msgid "Save as a template"
+msgstr "Enregistrer comme modèle"
+
+msgid "Your template"
+msgstr "Votre modèle"
+
+msgid "Integrations"
+msgstr "Intégrations"
+
+msgid "Google Sheets"
+msgstr "Google Sheets"
+
+msgid "Newsletter"
+msgstr "Infolettre"
+
+msgid "CRM"
+msgstr "CRM"
+
+msgid "Text messages (Twilio)"
+msgstr "Textos (Twilio)"
+
+msgid "Service account key (JSON)"
+msgstr "Clé du compte de service (JSON)"
+
+msgid ""
+"Google Cloud console → IAM → Service accounts → Keys → Add a key (JSON). "
+"Enable the Google Sheets API, then share each spreadsheet with the address "
+"of the service account (client_email) as an editor."
+msgstr ""
+"Console Google Cloud → IAM → Comptes de service → Clés → Ajouter une clé "
+"(JSON). Activez l'API Google Sheets, puis partagez chaque feuille avec "
+"l'adresse du compte de service (client_email) en tant qu'éditeur."
+
+msgid "Mailchimp API key"
+msgstr "Clé API Mailchimp"
+
+msgid "Mailchimp → Profile → Extras → API keys. Ends with -us21 or similar."
+msgstr ""
+"Mailchimp → Profil → Extras → Clés API. Se termine par -us21 ou semblable."
+
+msgid "Brevo API key"
+msgstr "Clé API Brevo"
+
+msgid "Brevo → SMTP & API → API keys."
+msgstr "Brevo → SMTP et API → Clés API."
+
+msgid "HubSpot private app token"
+msgstr "Jeton d'application privée HubSpot"
+
+msgid ""
+"HubSpot → Settings → Integrations → Private apps, with the "
+"crm.objects.contacts.write scope."
+msgstr ""
+"HubSpot → Paramètres → Intégrations → Applications privées, avec la portée "
+"crm.objects.contacts.write."
+
+msgid "Account SID"
+msgstr "SID du compte"
+
+msgid "Auth token"
+msgstr "Jeton d'authentification"
+
+msgid "Sending number"
+msgstr "Numéro d'envoi"
+
+msgid "New entry {entry_id} on {form_title}."
+msgstr "Nouvelle réponse {entry_id} sur {form_title}."
+
+msgid "Subscriber"
+msgstr "Abonné"
+
+msgid "Add each entry to a Google Sheets spreadsheet"
+msgstr "Ajouter chaque réponse à une feuille Google Sheets"
+
+msgid "Needs the service account key in Legba Form → Settings → Integrations."
+msgstr ""
+"Nécessite la clé du compte de service dans Legba Form → Réglages → "
+"Intégrations."
+
+msgid "Address of the spreadsheet"
+msgstr "Adresse de la feuille de calcul"
+
+msgid ""
+"Paste the whole address (https://docs.google.com/spreadsheets/d/…). Share it"
+" with the service account as an editor."
+msgstr ""
+"Collez l'adresse complète (https://docs.google.com/spreadsheets/d/…). "
+"Partagez-la avec le compte de service en tant qu'éditeur."
+
+msgid "Tab name"
+msgstr "Nom de l'onglet"
+
+msgid "Empty = Sheet1."
+msgstr "Vide = Sheet1."
+
+msgid "Mailchimp audience ID"
+msgstr "ID de l'audience Mailchimp"
+
+msgid "Audience → Settings → Audience name and defaults. Empty = off."
+msgstr ""
+"Audience → Paramètres → Nom de l'audience et valeurs par défaut. Vide = "
+"désactivé."
+
+msgid "Mailchimp tags (commas)"
+msgstr "Étiquettes Mailchimp (virgules)"
+
+msgid "Brevo list number"
+msgstr "Numéro de liste Brevo"
+
+msgid "0 = off."
+msgstr "0 = désactivé."
+
+msgid "Subscribe only if this field is checked (field key)"
+msgstr "Abonner seulement si ce champ est coché (clé du champ)"
+
+msgid ""
+"Key of a Consent or Checkboxes field. Empty = everyone who gives an email."
+msgstr ""
+"Clé d'un champ Consentement ou Cases à cocher. Vide = toute personne qui "
+"donne un courriel."
+
+msgid "Create or update the contact in HubSpot"
+msgstr "Créer ou mettre à jour le contact dans HubSpot"
+
+msgid "Slack or Microsoft Teams webhook address"
+msgstr "Adresse webhook Slack ou Microsoft Teams"
+
+msgid ""
+"A message with the answers is posted in the channel. Slack: Incoming "
+"webhooks. Teams: Workflows → \"Post to a channel when a webhook request is "
+"received\"."
+msgstr ""
+"Un message avec les réponses est publié dans le canal. Slack : Incoming "
+"webhooks. Teams : Workflows → « Publier dans un canal lorsqu'une requête "
+"webhook est reçue »."
+
+msgid "Text message to these numbers"
+msgstr "Texto à ces numéros"
+
+msgid "International format, commas: +15145550123. Needs Twilio."
+msgstr ""
+"Format international, séparés par des virgules : +15145550123. Nécessite "
+"Twilio."
+
+msgid "Also text the person who answered (Phone field)"
+msgstr "Envoyer aussi un texto à la personne qui a répondu (champ Téléphone)"
+
+msgid "Text message"
+msgstr "Texto"
+
+msgid "Create a user account for the person"
+msgstr "Créer un compte utilisateur pour la personne"
+
+msgid ""
+"Uses the Email and Name fields. The person receives the WordPress email to "
+"choose a password."
+msgstr ""
+"Utilise les champs Courriel et Nom. La personne reçoit le courriel WordPress"
+" pour choisir un mot de passe."
+
+msgid "Role of the new account"
+msgstr "Rôle du nouveau compte"
+
+msgid "An account already exists with this email address. Please log in."
+msgstr ""
+"Un compte existe déjà avec cette adresse courriel. Veuillez vous connecter."
+
+msgid "Channel message"
+msgstr "Message de canal"
+
+msgid "the API key must end with the data center (-us21)."
+msgstr "la clé API doit se terminer par le centre de données (-us21)."
+
+msgid "New entry #%1$d — %2$s"
+msgstr "Nouvelle réponse n° %1$d — %2$s"
+
+msgid "Open the entry"
+msgstr "Ouvrir la réponse"
+
+msgid "Account not created: the email already has one."
+msgstr "Compte non créé : ce courriel en a déjà un."
+
+msgid "Account not created:"
+msgstr "Compte non créé :"
+
+msgid "User account created: %s"
+msgstr "Compte utilisateur créé : %s"
+
+msgid "Card, Apple Pay or Google Pay"
+msgstr "Carte, Apple Pay ou Google Pay"
+
+msgid "Interac e-Transfer"
+msgstr "Virement Interac"
+
+msgid "This code is not valid."
+msgstr "Ce code n'est pas valide."
+
+msgid "This code has expired."
+msgstr "Ce code est expiré."
+
+msgid "This code was already used the maximum number of times."
+msgstr "Ce code a déjà été utilisé le nombre maximal de fois."
+
+msgid "Total to pay"
+msgstr "Total à payer"
+
+msgid ""
+"Admin notice: no payment method is configured (Legba Form → Settings → "
+"Payments)."
+msgstr ""
+"Avis à l'administrateur : aucun mode de paiement n'est configuré (Legba Form"
+" → Réglages → Paiements)."
+
+msgid "Payment method"
+msgstr "Mode de paiement"
+
+msgid ""
+"Online payments are made on the secure page of Stripe or PayPal. Your card "
+"number never goes through this site."
+msgstr ""
+"Les paiements en ligne se font sur la page sécurisée de Stripe ou de PayPal."
+" Votre numéro de carte ne passe jamais par ce site."
+
+msgid "Choose a payment method."
+msgstr "Choisissez un mode de paiement."
+
+msgid "This payment link is not valid."
+msgstr "Ce lien de paiement n'est pas valide."
+
+msgid ""
+"The payment could not be confirmed. If you were charged, contact us with "
+"your entry number."
+msgstr ""
+"Le paiement n'a pas pu être confirmé. Si vous avez été débité·e, communiquez"
+" avec nous en indiquant votre numéro de réponse."
+
+msgid ""
+"The payment was cancelled, so your answers were not sent. You can fill the "
+"form again."
+msgstr ""
+"Le paiement a été annulé, vos réponses n'ont donc pas été envoyées. Vous "
+"pouvez remplir le formulaire de nouveau."
+
+msgid "Payment marked as received."
+msgstr "Paiement marqué comme reçu."
+
+msgid "Paid"
+msgstr "Payé"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Failed"
+msgstr "Échoué"
+
+msgid "Coupon %s"
+msgstr "Code promo %s"
+
+msgid "Reference"
+msgstr "Référence"
+
+msgid "Mark as paid"
+msgstr "Marquer comme payé"
+
+msgid "How to pay"
+msgstr "Comment payer"
+
+msgid "Payment total"
+msgstr "Total du paiement"
+
+msgid "Amount / donation"
+msgstr "Montant / don"
+
+msgid "Coupon"
+msgstr "Code promo"
+
+msgid "Ranking"
+msgstr "Classement"
+
+msgid "Amount of money"
+msgstr "Montant d'argent"
+
+msgid "Percentage"
+msgstr "Pourcentage"
+
+msgid "Formula"
+msgstr "Formule"
+
+msgid ""
+"Use {field:key} for answers, + - * / ^ ( ) and min(), max(), round(x, 2), "
+"ceil(), floor(), abs(), if(condition, yes, no). Choices with a price count "
+"as their price. Example: {field:adults} * 25 + {field:children} * 10"
+msgstr ""
+"Utilisez {field:key} pour les réponses, + - * / ^ ( ) et min(), max(), "
+"round(x, 2), ceil(), floor(), abs(), if(condition, oui, non). Les choix avec"
+" un prix comptent pour leur prix. Exemple : {field:adults} * 25 + "
+"{field:children} * 10"
+
+msgid "Show as"
+msgstr "Afficher comme"
+
+msgid "Decimals"
+msgstr "Décimales"
+
+msgid "Add this result to the payment total"
+msgstr "Ajouter ce résultat au total du paiement"
+
+msgid "Hide from visitors (still saved)"
+msgstr "Masquer aux visiteurs (toujours enregistré)"
+
+msgid "Suggested amounts"
+msgstr "Montants suggérés"
+
+msgid "Separated by commas: 10, 25, 50, 100"
+msgstr "Séparés par des virgules : 10, 25, 50, 100"
+
+msgid "Allow another amount"
+msgstr "Permettre un autre montant"
+
+msgid "Lines (one per line)"
+msgstr "Lignes (une par ligne)"
+
+msgid "Columns (one per line)"
+msgstr "Colonnes (une par ligne)"
+
+msgid "Items to rank"
+msgstr "Éléments à classer"
+
+msgid ""
+"Welcome\n"
+"Organization\n"
+"Content"
+msgstr ""
+"Accueil\n"
+"Organisation\n"
+"Contenu"
+
+msgid ""
+"Poor\n"
+"Fair\n"
+"Good\n"
+"Excellent"
+msgstr ""
+"Faible\n"
+"Passable\n"
+"Bien\n"
+"Excellent"
+
+msgid "First item"
+msgstr "Premier élément"
+
+msgid "Second item"
+msgstr "Deuxième élément"
+
+msgid "Third item"
+msgstr "Troisième élément"
+
+msgid "Choose one of the amounts."
+msgstr "Choisissez l'un des montants."
+
+msgid "Answer every line."
+msgstr "Répondez à chaque ligne."
+
+msgid "Signed"
+msgstr "Signé"
+
+msgid "Other amount"
+msgstr "Autre montant"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Signature area: draw with your mouse, finger or stylus."
+msgstr ""
+"Zone de signature : dessinez avec votre souris, votre doigt ou un stylet."
+
+msgid "Sign here"
+msgstr "Signez ici"
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid ""
+"Activate your license to use the Pro features (payments, calculations, "
+"signatures, conversational forms…)."
+msgstr ""
+"Activez votre licence pour utiliser les fonctionnalités Pro (paiements, "
+"calculs, signatures, formulaires conversationnels…)."
+
+msgid "Activate the license"
+msgstr "Activer la licence"
+
+msgid "Canadian dollar (CAD)"
+msgstr "Dollar canadien (CAD)"
+
+msgid "US dollar (USD)"
+msgstr "Dollar américain (USD)"
+
+msgid "Euro (EUR)"
+msgstr "Euro (EUR)"
+
+msgid "Pound sterling (GBP)"
+msgstr "Livre sterling (GBP)"
+
+msgid "Swiss franc (CHF)"
+msgstr "Franc suisse (CHF)"
+
+msgid "Haitian gourde (HTG)"
+msgstr "Gourde haïtienne (HTG)"
+
+msgid "CFA franc (XOF)"
+msgstr "Franc CFA (XOF)"
+
+msgid "Moroccan dirham (MAD)"
+msgstr "Dirham marocain (MAD)"
+
+msgid "Currency"
+msgstr "Devise"
+
+msgid "Stripe (cards, Apple Pay, Google Pay)"
+msgstr "Stripe (cartes, Apple Pay, Google Pay)"
+
+msgid "PayPal"
+msgstr "PayPal"
+
+msgid "Interac e-Transfer and other offline payments"
+msgstr "Virement Interac et autres paiements hors ligne"
+
+msgid "Secret key"
+msgstr "Clé secrète"
+
+msgid ""
+"Stripe dashboard → Developers → API keys (sk_live_… or sk_test_… to try)."
+msgstr ""
+"Tableau de bord Stripe → Developers → API keys (sk_live_… ou sk_test_… pour "
+"essayer)."
+
+msgid "Webhook signing secret"
+msgstr "Secret de signature du webhook"
+
+msgid ""
+"Optional but recommended. Add an endpoint with this address and the event "
+"checkout.session.completed, then paste its secret (whsec_…): %s"
+msgstr ""
+"Facultatif, mais recommandé. Ajoutez un point de terminaison avec cette "
+"adresse et l'événement checkout.session.completed, puis collez son secret "
+"(whsec_…) : %s"
+
+msgid "Client ID"
+msgstr "ID client"
+
+msgid "Secret"
+msgstr "Secret"
+
+msgid "developer.paypal.com → Apps & Credentials."
+msgstr "developer.paypal.com → Apps & Credentials."
+
+msgid "Test mode (sandbox)"
+msgstr "Mode test (sandbox)"
+
+msgid "Name shown to visitors"
+msgstr "Nom affiché aux visiteurs"
+
+msgid "Instructions"
+msgstr "Instructions"
+
+msgid ""
+"Shown after sending and in the {payment_instructions} merge tag. Example: "
+"send {payment_total} to pay@example.org, message: entry {entry_id}. Leave "
+"empty to turn offline payment off."
+msgstr ""
+"Affichées après l'envoi et dans la balise de fusion {payment_instructions}. "
+"Exemple : envoyez {payment_total} à pay@example.org, message : réponse "
+"{entry_id}. Laissez vide pour désactiver le paiement hors ligne."
+
+msgid "Payments"
+msgstr "Paiements"
+
+msgid "Conversational form: one question at a time"
+msgstr "Formulaire conversationnel : une question à la fois"
+
+msgid ""
+"Big, friendly questions shown one by one, answered with the Enter key. Great"
+" on phones."
+msgstr ""
+"De grandes questions conviviales affichées une à une, auxquelles on répond "
+"avec la touche Entrée. Idéal sur téléphone."
+
+msgid "Main color of this form"
+msgstr "Couleur principale de ce formulaire"
+
+msgid "Hexadecimal color such as #0f766e. Empty = site default."
+msgstr ""
+"Couleur hexadécimale, comme #0f766e. Vide = couleur par défaut du site."
+
+msgid "Accent color of this form"
+msgstr "Couleur d'accent de ce formulaire"
+
+msgid "Custom CSS"
+msgstr "CSS personnalisé"
+
+msgid "Applies to this form only when your rules start with .lgf-form-{id}."
+msgstr ""
+"S'applique à ce formulaire seulement si vos règles commencent par .lgf-"
+"form-{id}."
+
+msgid "Collect a payment"
+msgstr "Percevoir un paiement"
+
+msgid ""
+"The amount is the sum of priced choices, \"Amount\" fields and calculations "
+"marked as a price, minus coupons. Add a \"Total\" field to show it."
+msgstr ""
+"Le montant correspond à la somme des choix avec prix, des champs « Montant »"
+" et des calculs marqués comme prix, moins les codes promo. Ajoutez un champ "
+"« Total » pour l'afficher."
+
+msgid "Payment methods"
+msgstr "Modes de paiement"
+
+msgid "Keys and instructions are set in Legba Form → Settings → Payments."
+msgstr ""
+"Les clés et les instructions se règlent dans Legba Form → Réglages → "
+"Paiements."
+
+msgid "Every configured method"
+msgstr "Tous les modes configurés"
+
+msgid "Online only (Stripe and PayPal)"
+msgstr "En ligne seulement (Stripe et PayPal)"
+
+msgid "Stripe only"
+msgstr "Stripe seulement"
+
+msgid "PayPal only"
+msgstr "PayPal seulement"
+
+msgid "Offline only (Interac, cash…)"
+msgstr "Hors ligne seulement (Interac, comptant…)"
+
+msgid "Description on the payment page"
+msgstr "Description sur la page de paiement"
+
+msgid "Coupon codes"
+msgstr "Codes promo"
+
+msgid ""
+"One per line: CODE|10% or CODE|5 (fixed amount), then optional |maximum "
+"uses|last day (2026-12-31). Add a \"Coupon\" field to the form."
+msgstr ""
+"Un par ligne : CODE|10% ou CODE|5 (montant fixe), puis, en option, "
+"|utilisations maximales|dernier jour (2026-12-31). Ajoutez un champ « Code "
+"promo » au formulaire."
+
+msgid "Save and resume"
+msgstr "Enregistrer et reprendre"
+
+msgid "\"Save and continue later\" button"
+msgstr "Bouton « Enregistrer et continuer plus tard »"
+
+msgid ""
+"Visitors get a personal link (also sent to the email they entered) to finish"
+" the form later."
+msgstr ""
+"Les visiteurs obtiennent un lien personnel (aussi envoyé au courriel saisi) "
+"pour terminer le formulaire plus tard."
+
+msgid "The link works for (days)"
+msgstr "Le lien est valide pendant (jours)"
+
+msgid "Keep partial entries"
+msgstr "Conserver les réponses partielles"
+
+msgid ""
+"When a visitor starts the form and leaves, their answers are kept as a "
+"partial entry so you can follow up. Mention it in your privacy policy."
+msgstr ""
+"Lorsqu'un visiteur commence le formulaire puis le quitte, ses réponses sont "
+"conservées comme réponse partielle pour que vous puissiez faire un suivi. "
+"Mentionnez-le dans votre politique de confidentialité."
+
+msgid "Automation"
+msgstr "Automatisation"
+
+msgid "Webhooks (one address per line)"
+msgstr "Webhooks (une adresse par ligne)"
+
+msgid ""
+"Each new entry (and each confirmed payment) is sent as JSON to these "
+"addresses: Zapier, Make, n8n, your CRM…"
+msgstr ""
+"Chaque nouvelle réponse (et chaque paiement confirmé) est envoyée en JSON à "
+"ces adresses : Zapier, Make, n8n, votre CRM…"
+
+msgid "Signing secret"
+msgstr "Secret de signature"
+
+msgid ""
+"When set, requests carry an X-Legba-Signature header: sha256= HMAC of the "
+"body."
+msgstr ""
+"Si défini, les requêtes comportent un en-tête X-Legba-Signature : sha256= "
+"HMAC du corps."
+
+msgid "Attach a PDF of the answers to the emails"
+msgstr "Joindre un PDF des réponses aux courriels"
+
+msgid "Show the places left on limited choices"
+msgstr "Afficher les places restantes pour les choix limités"
+
+msgid "Create a post from each entry"
+msgstr "Créer une publication à partir de chaque réponse"
+
+msgid "Testimonials, directory listings, event proposals…"
+msgstr "Témoignages, fiches de répertoire, propositions d'événements…"
+
+msgid "Post type"
+msgstr "Type de publication"
+
+msgid "Pending review"
+msgstr "En attente de relecture"
+
+msgid "Published"
+msgstr "Publié"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "Featured image: key of a file field"
+msgstr "Image mise en avant : clé d'un champ de fichier"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "press Enter ↵"
+msgstr "appuyez sur Entrée ↵"
+
+msgid "Save and continue later"
+msgstr "Enregistrer et continuer plus tard"
+
+msgid "Your answers are saved. Use this link to come back:"
+msgstr "Vos réponses sont enregistrées. Utilisez ce lien pour revenir :"
+
+msgid "Saving is not possible right now. Please try again later."
+msgstr ""
+"L'enregistrement est impossible pour le moment. Veuillez réessayer plus "
+"tard."
+
+msgid "We also sent the link to your email."
+msgstr "Nous avons aussi envoyé le lien à votre courriel."
+
+msgid "Copy the link"
+msgstr "Copier le lien"
+
+msgid "Welcome back! Your saved answers are filled in."
+msgstr "Bon retour ! Vos réponses enregistrées ont été remplies."
+
+msgid "Coupon applied."
+msgstr "Code promo appliqué."
+
+msgid "Closed on this day. Choose another day."
+msgstr "Fermé ce jour-là. Choisissez un autre jour."
+
+msgid "Loading the free times…"
+msgstr "Chargement des heures libres…"
+
+msgid "No free time on this day. Choose another day."
+msgstr "Aucune heure libre ce jour-là. Choisissez un autre jour."
+
+msgid "%s places"
+msgstr "%s places"
+
+msgid "Choose a day and a time."
+msgstr "Choisissez un jour et une heure."
+
+msgid "Fill at least %s line(s)."
+msgstr "Remplissez au moins %s ligne(s)."
+
+msgid "Hidden from visitors"
+msgstr "Masqué aux visiteurs"
+
+msgid "Quiz points"
+msgstr "Points du quiz"
+
+msgid "Quiz"
+msgstr "Quiz"
+
+msgid "This form is a quiz"
+msgstr "Ce formulaire est un quiz"
+
+msgid ""
+"Give points to the right choices in the \"Quiz points\" column of each "
+"question. The score is saved with each entry."
+msgstr ""
+"Donnez des points aux bons choix dans la colonne « Points du quiz » de "
+"chaque question. Le score est enregistré avec chaque réponse."
+
+msgid "Pass mark (%)"
+msgstr "Note de passage (%)"
+
+msgid "Show the score and the right answers after sending"
+msgstr "Afficher le score et les bonnes réponses après l'envoi"
+
+msgid "Merge tags: {quiz_score}, {quiz_max}, {quiz_percent}, {quiz_result}."
+msgstr "Balises : {quiz_score}, {quiz_max}, {quiz_percent}, {quiz_result}."
+
+msgid "Passed"
+msgstr "Réussi"
+
+msgid "Not passed"
+msgstr "Non réussi"
+
+msgid "Right answer:"
+msgstr "Bonne réponse :"
+
+msgid "Repeater (add another)"
+msgstr "Répéteur (ajouter un autre)"
+
+msgid "Questions of each line"
+msgstr "Questions de chaque ligne"
+
+msgid ""
+"One per line: Label|type. Types: text, email, number, date, phone, "
+"select:Choice A;Choice B. Example: Name|text then Age|number"
+msgstr ""
+"Une par ligne : Libellé|type. Types : text, email, number, date, phone, "
+"select:Choix A;Choix B. Exemple : Nom|text puis Âge|number"
+
+msgid "Minimum lines"
+msgstr "Lignes minimum"
+
+msgid "Maximum lines"
+msgstr "Lignes maximum"
+
+msgid "Text of the \"add\" button"
+msgstr "Texte du bouton « ajouter »"
+
+msgid "Participants"
+msgstr "Participants"
+
+msgid ""
+"Name|text\n"
+"Age|number"
+msgstr ""
+"Nom|text\n"
+"Âge|number"
+
+msgid "Add a participant"
+msgstr "Ajouter un participant"
+
+msgid "Remove this line"
+msgstr "Retirer cette ligne"
+
+msgid "Add a line"
+msgstr "Ajouter une ligne"
+
+msgid "Reports"
+msgstr "Rapports"
+
+msgid "Views and entries per day"
+msgstr "Vues et réponses par jour"
+
+msgid "Views"
+msgstr "Vues"
+
+msgid "Charts of the answers to every question."
+msgstr "Graphiques des réponses à chaque question."
+
+msgid "Period"
+msgstr "Période"
+
+msgid "Last %d days"
+msgstr "%d derniers jours"
+
+msgid "Export the report (CSV)"
+msgstr "Exporter le rapport (CSV)"
+
+msgid "left before the end"
+msgstr "ont quitté avant la fin"
+
+msgid "median time to fill"
+msgstr "temps médian de remplissage"
+
+msgid "collected"
+msgstr "recueilli"
+
+msgid "Direct"
+msgstr "Direct"
+
+msgid "Where people come from"
+msgstr "D'où viennent les gens"
+
+msgid "Last question answered before leaving"
+msgstr "Dernière question répondue avant de partir"
+
+msgid ""
+"From partial entries (turn them on in the form settings → Save and resume)."
+msgstr ""
+"D'après les réponses partielles (activez-les dans les réglages du formulaire"
+" → Enregistrer et reprendre)."
+
+msgid "%1$s answers out of %2$s"
+msgstr "%1$s réponses sur %2$s"
+
+msgid "Average"
+msgstr "Moyenne"
+
+msgid "average position %s"
+msgstr "position moyenne %s"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Answer"
+msgstr "Réponse"
+
+msgid "Count"
+msgstr "Nombre"
+
+msgid "The Google service account key is missing (Settings → Integrations)."
+msgstr ""
+"La clé du compte de service Google est manquante (Réglages → Intégrations)."
+
+msgid "The Google key could not sign the request."
+msgstr "La clé Google n'a pas pu signer la requête."
+
+msgid "The spreadsheet address is not valid."
+msgstr "L'adresse de la feuille de calcul n'est pas valide."
+
+msgid "Send all to Google Sheets"
+msgstr "Tout envoyer vers Google Sheets"
+
+msgid "Cloudflare Turnstile (optional)"
+msgstr "Cloudflare Turnstile (facultatif)"
+
+msgid "Site key"
+msgstr "Clé du site"
+
+msgid ""
+"Free in your Cloudflare dashboard → Turnstile. When both keys are set, every"
+" form shows a privacy-friendly check (no puzzles). Cloudflare receives the "
+"visitor’s IP address."
+msgstr ""
+"Gratuit dans votre tableau de bord Cloudflare → Turnstile. Lorsque les deux "
+"clés sont définies, chaque formulaire affiche une vérification respectueuse "
+"de la vie privée (sans casse-tête). Cloudflare reçoit l’adresse IP du "
+"visiteur."
+
+msgid "Please confirm you are not a robot."
+msgstr "Veuillez confirmer que vous n’êtes pas un robot."
+
+msgid "Please confirm your email address"
+msgstr "Veuillez confirmer votre adresse courriel"
+
+msgid ""
+"Hello,\n"
+"\n"
+"Please click this link to confirm your answers to {form_title}:\n"
+"\n"
+"{optin_link}\n"
+"\n"
+"If you did not fill this form, ignore this email."
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Veuillez cliquer sur ce lien pour confirmer vos réponses à {form_title} :\n"
+"\n"
+"{optin_link}\n"
+"\n"
+"Si vous n'avez pas rempli ce formulaire, ignorez ce courriel."
+
+msgid "Your request was accepted"
+msgstr "Votre demande a été acceptée"
+
+msgid ""
+"Hello,\n"
+"\n"
+"Good news: your request ({form_title}) was accepted.\n"
+"\n"
+"{decision_note}\n"
+"\n"
+"{site_name}"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Bonne nouvelle : votre demande ({form_title}) a été acceptée.\n"
+"\n"
+"{decision_note}\n"
+"\n"
+"{site_name}"
+
+msgid "About your request"
+msgstr "À propos de votre demande"
+
+msgid ""
+"Hello,\n"
+"\n"
+"Thank you for your interest. We are not able to accept your request ({form_title}) this time.\n"
+"\n"
+"{decision_note}\n"
+"\n"
+"{site_name}"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Merci de votre intérêt. Nous ne pouvons pas accepter votre demande ({form_title}) cette fois-ci.\n"
+"\n"
+"{decision_note}\n"
+"\n"
+"{site_name}"
+
+msgid "A follow-up about {form_title}"
+msgstr "Un suivi à propos de {form_title}"
+
+msgid "Nobody"
+msgstr "Personne"
+
+msgid "Workflow"
+msgstr "Flux de travail"
+
+msgid "Ask the person to confirm their email address"
+msgstr "Demander à la personne de confirmer son adresse courriel"
+
+msgid ""
+"The entry stays \"awaiting confirmation\" and your emails, integrations and "
+"webhooks wait until the person clicks the link. Needs an Email field."
+msgstr ""
+"La réponse reste « en attente de confirmation » et vos courriels, "
+"intégrations et webhooks attendent que la personne clique sur le lien. "
+"Nécessite un champ Courriel."
+
+msgid "Subject of the confirmation request"
+msgstr "Objet de la demande de confirmation"
+
+msgid "Confirmation request"
+msgstr "Demande de confirmation"
+
+msgid "Keep {optin_link}: it is the confirmation link."
+msgstr "Gardez {optin_link} : c'est le lien de confirmation."
+
+msgid "Approve or refuse each entry"
+msgstr "Accepter ou refuser chaque réponse"
+
+msgid ""
+"Buttons on the entry page send the email below to the person. Use "
+"{decision_note} for your personal message."
+msgstr ""
+"Des boutons sur la page de la réponse envoient le courriel ci-dessous à la "
+"personne. Utilisez {decision_note} pour votre message personnel."
+
+msgid "Subject when accepted"
+msgstr "Objet en cas d'acceptation"
+
+msgid "Message when accepted"
+msgstr "Message en cas d'acceptation"
+
+msgid "Subject when refused"
+msgstr "Objet en cas de refus"
+
+msgid "Message when refused"
+msgstr "Message en cas de refus"
+
+msgid "Assign new entries to"
+msgstr "Assigner les nouvelles réponses à"
+
+msgid "This person receives an email with the link to each new entry."
+msgstr ""
+"Cette personne reçoit un courriel avec le lien vers chaque nouvelle réponse."
+
+msgid "Send a follow-up email after (days, 0 = never)"
+msgstr "Envoyer un courriel de suivi après (jours, 0 = jamais)"
+
+msgid ""
+"Sent to the person who answered: satisfaction survey, reminder, thank you…"
+msgstr ""
+"Envoyé à la personne qui a répondu : sondage de satisfaction, rappel, "
+"remerciement…"
+
+msgid "Follow-up subject"
+msgstr "Objet du suivi"
+
+msgid "Follow-up message"
+msgstr "Message de suivi"
+
+msgid "Summary email"
+msgstr "Courriel récapitulatif"
+
+msgid "Send a summary of new entries"
+msgstr "Envoyer un récapitulatif des nouvelles réponses"
+
+msgid "Never"
+msgstr "Jamais"
+
+msgid "Every day"
+msgstr "Chaque jour"
+
+msgid "Every Monday"
+msgstr "Chaque lundi"
+
+msgid "Counts per form and a CSV file of the new entries."
+msgstr "Nombres par formulaire et un fichier CSV des nouvelles réponses."
+
+msgid "Send the summary to"
+msgstr "Envoyer le récapitulatif à"
+
+msgid ""
+"One more step: we sent you an email. Click the link in it to confirm your "
+"answers."
+msgstr ""
+"Encore une étape : nous vous avons envoyé un courriel. Cliquez sur le lien "
+"qu'il contient pour confirmer vos réponses."
+
+msgid "This confirmation link is not valid."
+msgstr "Ce lien de confirmation n'est pas valide."
+
+msgid "Follow-up email sent."
+msgstr "Courriel de suivi envoyé."
+
+msgid "Assigned to %s."
+msgstr "Assigné à %s."
+
+msgid "Entry #%1$d assigned to you: %2$s"
+msgstr "Réponse n° %1$d qui vous est assignée : %2$s"
+
+msgid ""
+"Hello,\n"
+"\n"
+"This entry is now yours to follow up:\n"
+"\n"
+"{entry_url}\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"Bonjour,\n"
+"\n"
+"Cette réponse vous est maintenant confiée pour le suivi :\n"
+"\n"
+"{entry_url}\n"
+"\n"
+"{all_fields}"
+
+msgid "Refused"
+msgstr "Refusée"
+
+msgid "Follow-up"
+msgstr "Suivi"
+
+msgid "Email not confirmed yet"
+msgstr "Courriel pas encore confirmé"
+
+msgid "Email confirmed"
+msgstr "Courriel confirmé"
+
+msgid "Personal message (optional, added to the email)"
+msgstr "Message personnel (facultatif, ajouté au courriel)"
+
+msgid "Email the person"
+msgstr "Écrire à la personne"
+
+msgid "Accept"
+msgstr "Accepter"
+
+msgid "Refuse"
+msgstr "Refuser"
+
+msgid "Assigned to"
+msgstr "Assignée à"
+
+msgid "Assign"
+msgstr "Assigner"
+
+msgid "Accepted."
+msgstr "Acceptée."
+
+msgid "Refused."
+msgstr "Refusée."
+
+msgid "Email sent to the person."
+msgstr "Courriel envoyé à la personne."
+
+msgid "%1$s: %2$d new"
+msgstr "%1$s : %2$d nouvelle(s)"
+
+msgid "New entries on %s"
+msgstr "Nouvelles réponses sur %s"
+
+msgid "New entries"
+msgstr "Nouvelles réponses"
+
+msgid "%d field"
+msgid_plural "%d fields"
+msgstr[0] "%d champ"
+msgstr[1] "%d champs"
+
+msgid "%d entry updated."
+msgid_plural "%d entries updated."
+msgstr[0] "%d réponse mise à jour."
+msgstr[1] "%d réponses mises à jour."
+
+msgid "%d entry deleted."
+msgid_plural "%d entries deleted."
+msgstr[0] "%d réponse supprimée."
+msgstr[1] "%d réponses supprimées."
+
+msgid "Enter at least %d character."
+msgid_plural "Enter at least %d characters."
+msgstr[0] "Saisissez au moins %d caractère."
+msgstr[1] "Saisissez au moins %d caractères."
+
+msgid "Enter at most %d character."
+msgid_plural "Enter at most %d characters."
+msgstr[0] "Saisissez au plus %d caractère."
+msgstr[1] "Saisissez au plus %d caractères."
+
+msgid "Choose at least %d option."
+msgid_plural "Choose at least %d options."
+msgstr[0] "Choisissez au moins %d option."
+msgstr[1] "Choisissez au moins %d options."
+
+msgid "Choose at most %d option."
+msgid_plural "Choose at most %d options."
+msgstr[0] "Choisissez au plus %d option."
+msgstr[1] "Choisissez au plus %d options."
+
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d étoile"
+msgstr[1] "%d étoiles"
+
+msgid "You can send %d file at most."
+msgid_plural "You can send %d files at most."
+msgstr[0] "Vous pouvez envoyer %d fichier au maximum."
+msgstr[1] "Vous pouvez envoyer %d fichiers au maximum."
+
+msgid "%d place left"
+msgid_plural "%d places left"
+msgstr[0] "%d place restante"
+msgstr[1] "%d places restantes"
+
+msgid "Fill at least %d line."
+msgid_plural "Fill at least %d lines."
+msgstr[0] "Remplissez au moins %d ligne."
+msgstr[1] "Remplissez au moins %d lignes."
