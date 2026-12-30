@@ -2,10 +2,11 @@
 /**
  * Plugin Name:       Legba Form
  * Description:       Modern drag-and-drop form builder: 23 field types, conditional logic, multi-step forms, file uploads, entries dashboard, email notifications, spam protection and statistics.
- * Version:           1.0.2
+ * Version:           1.0.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
- * Author:            Pierre Richard Thomas
+ * Author:            Legba Father
+ * Author URI:        https://getlegba.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       legba-form
@@ -29,7 +30,7 @@ if ( defined( 'LEGBA_FORM_VERSION' ) ) {
 	return;
 }
 
-define( 'LEGBA_FORM_VERSION', '1.0.2' );
+define( 'LEGBA_FORM_VERSION', '1.0.3' );
 define( 'LEGBA_FORM_FILE', __FILE__ );
 define( 'LEGBA_FORM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LEGBA_FORM_URL', plugin_dir_url( __FILE__ ) );

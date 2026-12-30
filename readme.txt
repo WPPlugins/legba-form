@@ -2,9 +2,9 @@
 Contributors: pierreht
 Tags: form builder, contact form, multi-step form, conditional logic, survey
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -140,6 +140,9 @@ Yes: the shortcode works in any builder, widget or theme template.
 9. Emails with merge tags.
 
 == Changelog ==
+
+= 1.0.3 =
+* The plugin is now published under the name Legba Father (https://getlegba.com). No functional change.
 
 = 1.0.2 =
 * Security: every form now carries a WordPress nonce that is checked when the form is sent (refreshed automatically on cached pages).
